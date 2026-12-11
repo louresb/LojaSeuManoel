@@ -1,3 +1,5 @@
+<!-- readme-language: pt-BR -->
+
 # Loja do Seu Manoel
 
 [![Build Status](https://github.com/louresb/LojaSeuManoel/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/louresb/LojaSeuManoel/actions/workflows/build-and-test.yml)
